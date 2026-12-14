@@ -24,6 +24,7 @@ const PodcastCalculator = lazy(() => import('./pages/PodcastCalculator'))
 const SetupPage = lazy(() => import('./pages/SetupPage'))
 const GearList = lazy(() => import('./pages/GearList'))
 const ChurchStudio = lazy(() => import('./pages/ChurchStudio'))
+const ConsultationPage = lazy(() => import('./pages/ConsultationPage'))
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -62,6 +63,7 @@ export default function App() {
               <Route path="/blog/:slug" element={<BlogPost />} />
               <Route path="/locations/:slug" element={<LocationPage locations={locationPages} />} />
               <Route path="/church-podcast-studio-atlanta" element={<ChurchStudio />} />
+              <Route path="/podcast-studio-consultation-atlanta" element={<ConsultationPage />} />
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />
               <Route path="*" element={<NotFound />} />
             </Route>

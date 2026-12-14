@@ -12,6 +12,7 @@ const navLinks = [
   { to: '/gear', label: 'Gear List' },
   { to: '/setup', label: 'Studio Setup' },
   { to: '/church-podcast-studio-atlanta', label: 'Church Podcast Studios' },
+  { to: '/podcast-studio-consultation-atlanta', label: 'Studio Consultation' },
 ]
 
 const serviceAreas = [

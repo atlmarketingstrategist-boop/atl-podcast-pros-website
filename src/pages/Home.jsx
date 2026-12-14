@@ -331,7 +331,7 @@ export default function Home() {
         <div className="container">
           <div className="fade-up" ref={fadeRef}>
             <p className="home-resources__text">
-              Still researching? Learn more about <Link to="/blog/in-home-podcast-studio-setup-atlanta">in-home podcast studio installation across metro Atlanta</Link>, <Link to="/blog/podcast-studio-setup-cost-2026">what a podcast studio setup costs in 2026</Link>, <Link to="/blog/best-podcast-equipment-home-studio-2026">the podcast equipment we recommend at every budget</Link>, or our work with <Link to="/church-podcast-studio-atlanta">churches and ministries in Atlanta</Link>.
+              Still researching? Learn more about <Link to="/blog/in-home-podcast-studio-setup-atlanta">in-home podcast studio installation across metro Atlanta</Link>, <Link to="/blog/podcast-studio-setup-cost-2026">what a podcast studio setup costs in 2026</Link>, <Link to="/blog/best-podcast-equipment-home-studio-2026">the podcast equipment we recommend at every budget</Link>, <Link to="/podcast-studio-consultation-atlanta">how our on-site studio walkthrough works</Link>, or our work with <Link to="/church-podcast-studio-atlanta">churches and ministries in Atlanta</Link>.
             </p>
           </div>
         </div>

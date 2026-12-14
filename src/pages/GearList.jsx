@@ -184,6 +184,11 @@ export default function GearList() {
             <p className="gl-intro__body">
               This gear list is built for serious podcasters, content creators, faith leaders, executives, and professionals who want a permanent broadcast-quality recording setup, not a temporary workaround. Every item listed here has been installed in real studio builds across Atlanta by the ATL Podcast Pros team. The list is organized into three categories: Video, Lighting, and Audio. Use the filter tabs to jump to the category you need or browse the full list below.
             </p>
+            <p className="gl-intro__body">
+              Comparing microphones, interfaces, and lights at different price points? Our guide to the{' '}
+              <Link className="gl-calc-link" to="/blog/best-podcast-equipment-home-studio-2026">best podcast equipment for every budget</Link>{' '}
+              lays out starter, mid-tier, and premium picks side by side.
+            </p>
             <p className="gl-intro__note">
               Prices are shown at time of publication. Click any item to see the current Amazon price.
             </p>

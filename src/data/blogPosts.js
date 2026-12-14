@@ -1,3 +1,36 @@
+// FAQ entries feed both the visible FAQ section and the FAQPage schema in BlogPost.jsx.
+const equipmentFaq = [
+  {
+    q: 'What podcast equipment do I need to get started?',
+    a: 'A microphone, headphones, and a way to get audio into your computer. The Audio-Technica ATR2100x-USB connects over both USB and XLR, so you can start without an audio interface and add one later. Pair it with Sony MDR-7506 closed-back headphones, which do not bleed audio back into the microphone.',
+  },
+  {
+    q: 'What is the best podcast microphone?',
+    a: 'The Shure SM7B is the microphone we install most often, and it needs a strong preamp or a Cloudlifter CL-1. For new professional installs our top pick is the Shure SM7dB, which has a built-in preamp that adds up to 28 dB of clean gain. The Neumann TLM 102 condenser captures more detail, but only in a room with professional acoustic treatment.',
+  },
+  {
+    q: 'Do I need an audio interface for podcasting?',
+    a: 'You need one for any XLR microphone. The Focusrite Scarlett Solo covers a single host, the Scarlett 2i2 adds a second input for a co-host or guest, and the Rodecaster Pro II gives you four XLR inputs with built-in compression, EQ, and noise gating for multi-guest shows.',
+  },
+  {
+    q: 'Should I choose a dynamic or a condenser microphone?',
+    a: 'Choose a dynamic microphone for most home studios. Dynamics like the ATR2100x-USB and SM7B are forgiving in untreated rooms and reject much of the room noise around you. A condenser captures more detail and more room character, so it only outperforms a dynamic once the room is properly treated.',
+  },
+  {
+    q: 'What camera and lighting do I need for a video podcast?',
+    a: 'The Logitech Brio 4K is the best webcam option. For a cinematic look, use a Sony ZV-E10 II with a 16mm or 18mm lens and an Elgato Cam Link 4K. Two Elgato Key Lights give you a basic key and fill setup, and three Aputure Amaran 100d lights with softboxes are what we install in professional builds.',
+  },
+  {
+    q: 'Do I need acoustic treatment for a home podcast studio?',
+    a: 'Yes. We work most often with GIK Acoustics Q7d panels for mid-frequency absorption and their Monster and Scopus bass traps for room corners. GIK also offers a free room analysis that gives you a treatment plan based on your room dimensions.',
+  },
+]
+
+const faqHtml = (heading, items) => `
+      <h2>${heading}</h2>
+${items.map((f) => `      <h3>${f.q}</h3>\n      <p>${f.a}</p>`).join('\n')}
+`
+
 export const blogPosts = [
   {
     id: 28,
@@ -67,7 +100,7 @@ export const blogPosts = [
 
 <h2>Step 3: Equipment Basics, What You Actually Need vs Nice to Have</h2>
 
-<p>Gear is where beginners tend to overspend or freeze up entirely. The truth is that a great show needs far less equipment than you might think. Focus on a few essentials that directly affect sound quality, and treat everything else as an upgrade for later. For a full breakdown of what to buy at every budget, see our detailed <a href="/blog/podcast-equipment-list-beginners">podcast equipment list for beginners</a>, which walks through specific recommendations you can trust. You can also <a href="/podcast-budget-calculator">use our free budget calculator</a> to estimate your all-in studio investment.</p>
+<p>Gear is where beginners tend to overspend or freeze up entirely. The truth is that a great show needs far less equipment than you might think. Focus on a few essentials that directly affect sound quality, and treat everything else as an upgrade for later. For a full breakdown of what to buy at every budget, see our detailed <a href="/blog/podcast-equipment-list-beginners">podcast equipment list for beginners</a>, which walks through specific recommendations you can trust. If you would rather compare exact models, our <a href="/blog/best-podcast-equipment-home-studio-2026">podcast equipment comparison table</a> lines up starter, mid-tier, and premium picks for every category. You can also <a href="/podcast-budget-calculator">use our free budget calculator</a> to estimate your all-in studio investment.</p>
 
 <h3>Microphone</h3>
 
@@ -304,7 +337,7 @@ export const blogPosts = [
 
 <h3>Top Microphone Picks by Price</h3>
 
-<p>For entry-level flexibility, the Audio-Technica ATR2100x is a standout because it offers both USB and XLR connections in one affordable body, letting you start simple and migrate to an interface later without buying a new microphone. Stepping up, the Rode PodMic is a rugged XLR dynamic microphone with a warm, broadcast-friendly tone that has become a studio staple for good reason. The Shure MV7 bridges convenience and quality with both USB and XLR outputs plus onboard processing, making it a favorite for creators who want strong results with minimal fuss.</p>
+<p>For entry-level flexibility, the Audio-Technica ATR2100x is a standout because it offers both USB and XLR connections in one affordable body, letting you start simple and migrate to an interface later without buying a new microphone. Stepping up, the Rode PodMic is a rugged XLR dynamic microphone with a warm, broadcast-friendly tone that has become a studio staple for good reason. The Shure MV7 bridges convenience and quality with both USB and XLR outputs plus onboard processing, making it a favorite for creators who want strong results with minimal fuss. For the specific microphones, interfaces, cameras, and lights our installers put into home studios, see <a href="/blog/best-podcast-equipment-home-studio-2026">the best podcast equipment for a home studio</a>.</p>
 
 <p>At the professional end, the Shure SM7B is the microphone many people picture when they imagine a podcast studio, prized for its smooth vocal reproduction and excellent rejection of background noise, though it demands a strong interface or an inline preamp to drive it properly. The Electro-Voice RE20 is its most common rival, a broadcast classic used in radio stations for decades that delivers a consistent, controlled sound even when your mic technique drifts. Any of these microphones can anchor a great show. The right choice depends on your budget, your connection preference, and how much background noise your room produces. Our dedicated guide on choosing a <a href="/blog/podcast-microphone-home-studio-guide">podcast microphone for a home studio</a> goes deeper on matching a specific microphone to your space and voice.</p>
 
@@ -2469,7 +2502,7 @@ export const blogPosts = [
       <p>Setting up a home podcast studio comes down to a handful of steps done well: choose the quietest room with the softest surfaces, add acoustic treatment to control reflections, select a good microphone and audio interface, position the mic correctly, add a camera and lighting if you want video, and configure your recording and editing software. Getting every step right in a single DIY project takes time and technical knowledge, which is why many professionals have our team handle the full build.</p>
 
       <h3>What equipment do I need for a home podcast studio?</h3>
-      <p>At a minimum you need a quality microphone, an audio interface or mixer, closed-back headphones, some acoustic treatment, and recording software. If you are producing a video podcast, add a camera and proper lighting. The specific gear depends on your budget and whether you are recording solo or with guests, but the signal chain and acoustic treatment matter more to final quality than any single piece of equipment.</p>
+      <p>At a minimum you need a quality microphone, an audio interface or mixer, closed-back headphones, some acoustic treatment, and recording software. If you are producing a video podcast, add a camera and proper lighting. The specific gear depends on your budget and whether you are recording solo or with guests, but the signal chain and acoustic treatment matter more to final quality than any single piece of equipment. Our <a href="/blog/best-podcast-equipment-home-studio-2026">podcast studio equipment list by budget tier</a> names the exact models we recommend.</p>
 
       <h3>Do I need a dedicated room for a home podcast studio?</h3>
       <p>No. Many of our clients record in a home office, a converted closet, or a quiet corner of a room. Acoustic treatment and microphone technique matter far more than square footage. We design each setup to work within the space you already have rather than requiring a dedicated room.</p>
@@ -2571,11 +2604,46 @@ export const blogPosts = [
     title: 'The Best Podcast Equipment for a Home Studio in 2026',
     excerpt: "We've tested and installed hundreds of gear combinations. These are the mics, interfaces, cameras, and accessories our team recommends for every budget tier.",
     date: 'February 14, 2026',
-    readTime: '9 min read',
+    dateModified: '2026-12-14',
+    updatedLabel: 'Updated December 2026',
+    readTime: '11 min read',
     image: '/assets/images/blog-default.jpg',
-    metaTitle: 'Best Podcast Equipment for Home Studios | ATL Podcast Pros',
-    metaDescription: 'The best podcast microphones, interfaces, cameras, and accessories for home studios in 2026. Tested recommendations from professional installers.',
+    metaTitle: 'Podcast Equipment List: The Best Home Studio Gear (2026)',
+    metaDescription: 'Our 2026 podcast equipment list: the best mics, interfaces, headphones, cameras, lighting, and acoustic panels for a home studio, sorted by budget tier.',
+    faq: equipmentFaq,
     content: `
+      <div class="post-summary">
+        <p class="post-summary__label">The short answer</p>
+        <ul>
+          <li><strong>Starter:</strong> Audio-Technica ATR2100x-USB, Focusrite Scarlett Solo, Sony MDR-7506 headphones, and a Logitech Brio 4K webcam.</li>
+          <li><strong>Mid-tier:</strong> Shure SM7B with a Cloudlifter CL-1, Focusrite Scarlett 2i2, and a Sony ZV-E10 II with an Elgato Cam Link 4K.</li>
+          <li><strong>Premium:</strong> Shure SM7dB (or a Neumann TLM 102 in a treated room), Rodecaster Pro II, and Aputure Amaran 100d lights.</li>
+          <li><strong>Every tier:</strong> treat the room with GIK Acoustics panels and corner bass traps before upgrading the microphone.</li>
+        </ul>
+      </div>
+
+      <h2>Podcast Equipment Comparison Table</h2>
+
+      <p>Every item below is one we recommend in this guide. Scan across a row to see how each category scales from a starter setup to a professional build.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <thead>
+            <tr><th scope="col">Category</th><th scope="col">Starter</th><th scope="col">Mid-Tier</th><th scope="col">Premium</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Microphone</th><td>Audio-Technica ATR2100x-USB</td><td>Shure SM7B + Cloudlifter CL-1</td><td>Shure SM7dB, or Neumann TLM 102 in a treated room</td></tr>
+            <tr><th scope="row">Audio interface</th><td>Focusrite Scarlett Solo (4th Gen)</td><td>Focusrite Scarlett 2i2 (4th Gen)</td><td>Rodecaster Pro II</td></tr>
+            <tr><th scope="row">Headphones</th><td colspan="3">Sony MDR-7506 at every tier</td></tr>
+            <tr><th scope="row">Camera</th><td>Logitech Brio 4K</td><td>Sony ZV-E10 II + Elgato Cam Link 4K</td><td>Two Sony ZV-E10 II + Blackmagic ATEM Mini Pro</td></tr>
+            <tr><th scope="row">Lighting</th><td colspan="2">Two Elgato Key Lights (key and fill)</td><td>Three Aputure Amaran 100d with softboxes</td></tr>
+            <tr><th scope="row">Acoustics</th><td colspan="3">GIK Acoustics Q7d panels, plus Monster or Scopus bass traps in the corners</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Want to see the exact cameras, lenses, and switchers going into our installs right now? Browse <a href="/gear">the gear we install in real client studios</a>, with current Amazon pricing for every item.</p>
+
       <p>We install professional podcast studios for a living. Over the years, our team has tested, installed, and tuned hundreds of equipment combinations across dozens of home studios. The gear landscape changes every year, and the options available in 2026 are better than ever across every budget tier. This guide covers our current top recommendations for every major equipment category, from entry-level setups to broadcast-quality rigs.</p>
 
       <h2>Microphones</h2>
@@ -2650,8 +2718,11 @@ export const blogPosts = [
 
       <p>If you want a professional recommendation tailored to your specific space and goals, book a free call with our team. We serve clients across the Atlanta metro including <a href="/locations/podcast-studio-setup-buckhead">Buckhead</a>, <a href="/locations/podcast-studio-setup-midtown-atlanta">Midtown</a>, and <a href="/locations/podcast-studio-setup-decatur">Decatur</a>. No generic shopping lists, just a specific plan for your situation.</p>
 
+      ${faqHtml('Podcast Equipment FAQ', equipmentFaq)}
+
       <h2>Related Reading</h2>
       <ul>
+        <li><a href="/gear">Professional Podcast Studio Equipment List</a></li>
         <li><a href="/blog/podcast-microphone-home-studio-guide">How to Choose the Right Podcast Microphone</a></li>
         <li><a href="/blog/podcast-studio-setup-checklist">Podcast Studio Setup Checklist</a></li>
       </ul>

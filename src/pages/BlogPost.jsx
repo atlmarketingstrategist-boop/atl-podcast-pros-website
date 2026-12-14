@@ -12,6 +12,16 @@ const categoryColors = {
   'Case Study': '#4a1a7a',
 }
 
+// Schema dates must be ISO 8601. Post dates are stored as "Month D, YYYY".
+const toIsoDate = (value) => {
+  if (!value) return undefined
+  if (/^\d{4}-\d{2}-\d{2}$/.test(value)) return value
+  const d = new Date(value)
+  if (Number.isNaN(d.getTime())) return undefined
+  const pad = (n) => String(n).padStart(2, '0')
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`
+}
+
 export default function BlogPost() {
   const { slug } = useParams()
   const navigate = useNavigate()
@@ -67,7 +77,8 @@ export default function BlogPost() {
             '@type': 'BlogPosting',
             headline: post.title,
             description: post.metaDescription,
-            datePublished: post.date,
+            datePublished: toIsoDate(post.date),
+            dateModified: toIsoDate(post.dateModified || post.date),
             author: {
               '@type': 'Organization',
               name: 'ATL Podcast Pros',
@@ -86,6 +97,23 @@ export default function BlogPost() {
           }),
         }}
       />
+
+      {post.faq && post.faq.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: post.faq.map((f) => ({
+                '@type': 'Question',
+                name: f.q,
+                acceptedAnswer: { '@type': 'Answer', text: f.a },
+              })),
+            }),
+          }}
+        />
+      )}
 
       {/* Hero */}
       <section className="post-hero">
@@ -106,7 +134,10 @@ export default function BlogPost() {
               >
                 {post.category}
               </span>
-              <time className="post-hero__date">{post.date}</time>
+              <time className="post-hero__date" dateTime={toIsoDate(post.date)}>{post.date}</time>
+              {post.updatedLabel && (
+                <time className="post-hero__date post-hero__updated" dateTime={toIsoDate(post.dateModified)}>{post.updatedLabel}</time>
+              )}
               <span className="post-hero__read">{post.readTime}</span>
             </div>
             <h1 className="post-hero__title">{post.title}</h1>

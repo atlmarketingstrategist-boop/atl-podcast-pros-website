@@ -43,13 +43,13 @@ export default function Services() {
 
   return (
     <>
-      <title>Podcast Studio Setup & Management Services Atlanta | ATL Podcast Pros</title>
+      <title>Podcast Studio Installation Atlanta | Packages & Management</title>
       <link rel="canonical" href="https://atlpodcastpros.com/services" />
-      <meta name="description" content="Professional in-home podcast studio installation starting at $10K and ongoing podcast management from $698/mo. Serving Atlanta and beyond. Book a free call." />
+      <meta name="description" content="Podcast studio installation packages in Atlanta start at $10,000. Add ongoing podcast management at $698 or $1,098 per month. No long-term contracts required." />
       <meta property="og:type" content="website" />
       <meta property="og:site_name" content="ATL Podcast Pros" />
-      <meta property="og:title" content="Podcast Studio Setup & Management Services Atlanta | ATL Podcast Pros" />
-      <meta property="og:description" content="Professional in-home podcast studio installation starting at $10K and ongoing podcast management from $698/mo. Serving Atlanta and beyond. Book a free call." />
+      <meta property="og:title" content="Podcast Studio Installation Atlanta | Packages & Management" />
+      <meta property="og:description" content="Podcast studio installation packages in Atlanta start at $10,000. Add ongoing podcast management at $698 or $1,098 per month. No long-term contracts required." />
       <meta property="og:url" content="https://atlpodcastpros.com/services" />
       <meta property="og:image" content="https://atlpodcastpros.com/assets/images/home-hero2.jpeg" />
 
@@ -61,7 +61,7 @@ export default function Services() {
         <div className="page-hero__overlay" />
         <div className="container">
           <span className="section-eyebrow hero-line-1" style={{ color: 'rgba(166,30,49,0.9)' }}>Pricing and Services</span>
-          <h1 className="hero-line-2">Podcast Studio Setup &amp;<br />Management Services in Atlanta</h1>
+          <h1 className="hero-line-2">Podcast Studio Installation &amp;<br />Management in Atlanta</h1>
           <p className="hero-sub">Start with a studio. Add ongoing management when you are ready. No long-term commitments required.</p>
         </div>
       </section>
@@ -73,7 +73,7 @@ export default function Services() {
             <div className="service-block__header">
               <div className="service-block__badge">Service 01</div>
               <div className="section-heading-wrap">
-                <h2 className="service-block__title">Studio Setup</h2>
+                <h2 className="service-block__title">Studio Setup and Build Out</h2>
               </div>
               <p className="service-block__tagline">
                 We design and build a permanent, professional podcast studio inside your home or office. No tech knowledge required. One button to record.

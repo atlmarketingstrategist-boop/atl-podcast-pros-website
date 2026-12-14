@@ -334,3 +334,128 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* ==========================================
+   DETAILED SUBURB PAGES (LocationDetailed.jsx)
+   ========================================== */
+
+.loc-intro--solo {
+  grid-template-columns: 1fr;
+  max-width: 860px;
+}
+
+.loc-narrow {
+  max-width: 860px;
+}
+
+.loc-h2-light {
+  color: #fff;
+}
+
+.loc-lead {
+  line-height: 1.8;
+  margin-bottom: 1.2rem;
+}
+
+.loc-note {
+  margin-top: 1.4rem;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.loc-lead-light {
+  color: rgba(255, 255, 255, 0.65);
+  line-height: 1.8;
+  max-width: 640px;
+  margin: 16px auto 0;
+}
+
+.loc-lead-light--left {
+  margin: 0 0 1.4rem;
+  max-width: none;
+}
+
+.loc-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.loc-step {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 18px 22px;
+}
+
+.loc-step__num {
+  flex: 0 0 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loc-step h3 {
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: 1.02rem;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.loc-step p {
+  color: rgba(255, 255, 255, 0.65);
+  margin: 0;
+}
+
+.loc-included {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 10px 24px;
+}
+
+.loc-included--light li {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.loc-nearby {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.loc-nearby__card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 24px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: #fff;
+  font-family: var(--font-body);
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color 0.2s ease;
+}
+
+.loc-nearby__card:hover {
+  border-color: var(--color-primary);
+}
+
+.loc-nearby__arrow {
+  color: var(--color-primary);
+}

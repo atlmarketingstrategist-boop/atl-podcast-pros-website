@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { useBookingModal } from '../components/BookingModal'
+import LocationDetailed from './LocationDetailed'
 import './LocationPage.css'
 
 const whyInHome = [
@@ -61,6 +62,8 @@ export default function LocationPage({ locations }) {
       </div>
     )
   }
+
+  if (loc.detailed) return <LocationDetailed loc={loc} />
 
   const schemaData = {
     '@context': 'https://schema.org',

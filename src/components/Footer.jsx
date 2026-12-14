@@ -24,6 +24,9 @@ const serviceAreas = [
   { to: '/locations/podcast-studio-setup-marietta', label: 'Marietta' },
   { to: '/locations/podcast-studio-setup-roswell', label: 'Roswell' },
   { to: '/locations/podcast-studio-setup-dunwoody', label: 'Dunwoody' },
+  { to: '/locations/podcast-studio-setup-milton', label: 'Milton' },
+  { to: '/locations/podcast-studio-setup-cumming', label: 'Cumming' },
+  { to: '/locations/podcast-studio-setup-johns-creek', label: 'Johns Creek' },
 ]
 
 export default function Footer() {

@@ -357,6 +357,9 @@ export default function ConsultationPage() {
           <p className="cons-more fade-up" ref={fadeRef}>
             Want to see what a finished install includes? Read about our <Link to="/services">podcast studio installation packages</Link> or <Link to="/our-work">see our work</Link>.
           </p>
+          <p className="cons-more fade-up" ref={fadeRef}>
+            We have installed studios in <Link to="/locations/podcast-studio-setup-alpharetta">Alpharetta</Link>, <Link to="/locations/podcast-studio-setup-milton">Milton</Link>, <Link to="/locations/podcast-studio-setup-cumming">Cumming</Link>, and <Link to="/locations/podcast-studio-setup-johns-creek">Johns Creek</Link>, and we also serve <Link to="/locations/podcast-studio-setup-sandy-springs">Sandy Springs</Link> and <Link to="/locations/podcast-studio-setup-roswell">Roswell</Link>.
+          </p>
         </div>
       </section>
 

@@ -22,6 +22,10 @@
     { "source": "/about-us", "destination": "/about", "statusCode": 301 },
     { "source": "/about-us/", "destination": "/about", "statusCode": 301 },
     { "source": "/home", "destination": "/", "statusCode": 301 },
+    { "source": "/renting-a-podcast-studio-vs-building-your-own-the-true-cost-comparison", "destination": "/blog/renting-vs-building-podcast-studio", "statusCode": 301 },
+    { "source": "/renting-a-podcast-studio-vs-building-your-own-the-true-cost-comparison/", "destination": "/blog/renting-vs-building-podcast-studio", "statusCode": 301 },
+    { "source": "/podcast-interior-design", "destination": "/services", "statusCode": 301 },
+    { "source": "/podcast-interior-design/", "destination": "/services", "statusCode": 301 },
     { "source": "/blog/podcast-studio-setup-cost-atlanta-2026", "destination": "/blog/podcast-studio-setup-cost-2026", "statusCode": 301 },
     { "source": "/blog/podcast-studio-setup-cost-atlanta-2026/", "destination": "/blog/podcast-studio-setup-cost-2026", "statusCode": 301 }
   ],

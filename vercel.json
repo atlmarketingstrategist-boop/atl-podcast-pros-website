@@ -21,7 +21,9 @@
     { "source": "/contact/", "destination": "/book", "statusCode": 301 },
     { "source": "/about-us", "destination": "/about", "statusCode": 301 },
     { "source": "/about-us/", "destination": "/about", "statusCode": 301 },
-    { "source": "/home", "destination": "/", "statusCode": 301 }
+    { "source": "/home", "destination": "/", "statusCode": 301 },
+    { "source": "/blog/podcast-studio-setup-cost-atlanta-2026", "destination": "/blog/podcast-studio-setup-cost-2026", "statusCode": 301 },
+    { "source": "/blog/podcast-studio-setup-cost-atlanta-2026/", "destination": "/blog/podcast-studio-setup-cost-2026", "statusCode": 301 }
   ],
   "rewrites": [
     { "source": "/((?!assets/).*)", "destination": "/index.html" }

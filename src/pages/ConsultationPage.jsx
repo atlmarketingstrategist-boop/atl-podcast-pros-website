@@ -278,6 +278,18 @@ export default function ConsultationPage() {
         </div>
       </section>
 
+      {/* Design */}
+      <section className="section section-neutral cons-tight-top">
+        <div className="container cons-narrow fade-up" ref={fadeRef}>
+          <div className="section-heading-wrap">
+            <span className="section-eyebrow">Set Design</span>
+            <h2>Design Is Part of the Build</h2>
+          </div>
+          <p>Your audience sees your studio before they hear a word, so design is part of the build, not an add-on. Our in-house designer leads it. The best camera available will only show a blank wall in sharper detail; what makes a show look professional is the set the camera is pointed at.</p>
+          <p>Material costs vary, so the scope of the design depends directly on your budget. Design is included in a typical solo build, which lands around $15,000 all in. It is not included in the $10,000 minimum build.</p>
+        </div>
+      </section>
+
       {/* Process */}
       <section className="section section-dark">
         <div className="container cons-narrow">

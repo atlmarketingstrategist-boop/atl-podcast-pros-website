@@ -348,3 +348,26 @@
   line-height: 1.7;
   color: var(--color-text-muted);
 }
+
+.service-block__camera {
+  margin-top: 20px;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--color-text-muted);
+}
+
+.services-design {
+  padding-top: 0;
+}
+
+.services-design__inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.services-design__inner p {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--color-text-muted);
+  margin-top: 16px;
+}

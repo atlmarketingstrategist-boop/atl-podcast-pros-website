@@ -92,6 +92,9 @@ export default function Services() {
                   <li>Live recording session to confirm everything is perfect</li>
                   <li>30-day post-setup support by phone and email</li>
                 </ul>
+                <p className="service-block__camera">
+                  <strong>On cameras:</strong> we recommend more than one camera. If you are budget conscious you can keep it to one, but more investment generally produces better on-camera results.
+                </p>
                 <div className="service-block__cost">
                   <h3>What a Studio Build Costs</h3>
                   <p>
@@ -130,6 +133,20 @@ export default function Services() {
                 </p>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ======= DESIGN ======= */}
+      <section className="section section-neutral services-design">
+        <div className="container">
+          <div className="services-design__inner fade-up" ref={fadeRef}>
+            <div className="section-heading-wrap">
+              <span className="section-eyebrow">Set Design</span>
+              <h2>Design Is Part of the Build</h2>
+            </div>
+            <p>Your audience sees your studio before they hear a word, so design is part of the build, not an add-on. Our in-house designer leads it. The best camera available will only show a blank wall in sharper detail; what makes a show look professional is the set the camera is pointed at.</p>
+            <p>Material costs vary, so the scope of the design depends directly on your budget. Design is included in a typical solo build, which lands around $15,000 all in. It is not included in the $10,000 minimum build.</p>
           </div>
         </div>
       </section>

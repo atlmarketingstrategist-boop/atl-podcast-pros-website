@@ -351,6 +351,19 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* ======= AREAS WE SERVE ======= */}
+      <section className="section section-neutral home-areas" aria-labelledby="home-areas-heading">
+        <div className="container">
+          <div className="home-areas__inner">
+            <span className="section-eyebrow">Metro Atlanta</span>
+            <h2 id="home-areas-heading" className="home-areas__heading">Areas We Serve</h2>
+            <p className="home-areas__text">
+              Based in metro Atlanta. We have installed studios in <Link to="/locations/podcast-studio-setup-alpharetta">Alpharetta</Link>, <Link to="/locations/podcast-studio-setup-milton">Milton</Link>, <Link to="/locations/podcast-studio-setup-cumming">Cumming</Link> and <Link to="/locations/podcast-studio-setup-johns-creek">Johns Creek</Link>, and serve <Link to="/locations/podcast-studio-setup-sandy-springs">Sandy Springs</Link>, <Link to="/locations/podcast-studio-setup-roswell">Roswell</Link>, <Link to="/locations/podcast-studio-setup-buckhead">Buckhead</Link> and surrounding communities.
+            </p>
+          </div>
+        </div>
+      </section>
     </>
   )
 }

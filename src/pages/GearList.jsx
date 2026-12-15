@@ -79,7 +79,7 @@ const FAQS = [
   },
   {
     q: 'How much does professional podcast studio equipment cost?',
-    a: 'A complete professional podcast studio equipment package typically ranges from $8,000 to $20,000 depending on the number of cameras, lighting complexity, and whether you are starting from scratch or adding to existing gear. ATL Podcast Pros studio installations start at $10,000 all-in, which includes equipment sourcing, delivery, installation, calibration, and a walkthrough so you know exactly how to record. Use our free Podcast Studio Budget Calculator to get an estimate based on your specific setup.',
+    a: 'A complete professional podcast studio equipment package typically ranges from $8,000 to $20,000 depending on the number of cameras, lighting complexity, and whether you are starting from scratch or adding to existing gear. With ATL Podcast Pros, a minimal one-host studio is $10,000 all in, our fee plus the equipment you purchase, before set design, and a typical solo build with design lands around $15,000. Every build includes installation, calibration, and a walkthrough so you know exactly how to record. Use our free Podcast Studio Budget Calculator to get an estimate based on your specific setup.',
   },
   {
     q: 'What microphone do professional podcasters use?',

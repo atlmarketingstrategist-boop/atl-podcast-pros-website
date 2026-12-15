@@ -45,11 +45,11 @@ export default function Services() {
     <>
       <title>Podcast Studio Installation Atlanta | Packages & Management</title>
       <link rel="canonical" href="https://atlpodcastpros.com/services" />
-      <meta name="description" content="Podcast studio installation packages in Atlanta start at $10,000. Add ongoing podcast management at $698 or $1,098 per month. No long-term contracts required." />
+      <meta name="description" content="Podcast studio installation in Atlanta: from $10,000 for a minimal one-host setup before design; about $15,000 for a typical solo build with design." />
       <meta property="og:type" content="website" />
       <meta property="og:site_name" content="ATL Podcast Pros" />
       <meta property="og:title" content="Podcast Studio Installation Atlanta | Packages & Management" />
-      <meta property="og:description" content="Podcast studio installation packages in Atlanta start at $10,000. Add ongoing podcast management at $698 or $1,098 per month. No long-term contracts required." />
+      <meta property="og:description" content="Podcast studio installation in Atlanta: from $10,000 for a minimal one-host setup before design; about $15,000 for a typical solo build with design." />
       <meta property="og:url" content="https://atlpodcastpros.com/services" />
       <meta property="og:image" content="https://atlpodcastpros.com/assets/images/home-hero2.jpeg" />
 
@@ -92,6 +92,12 @@ export default function Services() {
                   <li>Live recording session to confirm everything is perfect</li>
                   <li>30-day post-setup support by phone and email</li>
                 </ul>
+                <div className="service-block__cost">
+                  <h3>What a Studio Build Costs</h3>
+                  <p>
+                    $10,000 is the all-in total, our fee plus the equipment you purchase, for a minimal build: one host, one microphone, one camera, and no in-person guests. It does not include set design, and we almost never build at this level. A typical solo host build lands around $15,000 all in, and that figure includes design. Shows with two or more hosts typically exceed $20,000 all in. Commercial and multi-host builds are scoped at an on-site walkthrough. We do not sell equipment or mark it up; you buy directly from the custom list we prepare for your space.
+                  </p>
+                </div>
                 <div className="trust-line" style={{ marginTop: 28 }}>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="20 6 9 17 4 12"/></svg>
                   No long-term contracts required
@@ -108,11 +114,11 @@ export default function Services() {
                 <div className="pricing-card">
                   <div className="pricing-card__label">Studio Setup</div>
                   <div className="pricing-card__price">
-                    <span className="pricing-card__from">Starting at</span>
+                    <span className="pricing-card__from">From</span>
                     <span className="pricing-card__amount">$10,000</span>
                   </div>
                   <p className="pricing-card__note">
-                    Final investment depends on room size, equipment tier, and scope. We will give you a firm quote after an in-person visit by a member of our team.
+                    For a minimal one-host setup, before set design. A typical solo build with design lands around $15,000, and two or more hosts typically exceed $20,000. Your Statement of Work follows the on-site walkthrough.
                   </p>
                   <button onClick={openModal} className="btn btn-primary btn-lg" style={{ width: '100%', justifyContent: 'center' }}>
                     Schedule a Free Call

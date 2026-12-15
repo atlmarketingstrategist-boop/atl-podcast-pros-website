@@ -119,7 +119,7 @@ const faqs = [
   },
   {
     q: 'How do we get a quote?',
-    a: 'Start with a free intro call. Our team looks at the actual space, learns who will be recording and what you want to publish, then provides a firm quote before anything is ordered. Installations start at $10,000, and we quote each project individually after a discovery call rather than working from a fixed package list.',
+    a: 'Start with a free intro call, then an on-site walkthrough. The walkthrough is $500 and is applied in full toward the project if you move forward. Our team looks at the actual space, learns who will be recording and what you want to publish, then provides an itemized Statement of Work before anything is ordered. A minimal one-host build is $10,000 all in and does not include set design. A typical solo build with design lands around $15,000, and shows with two or more hosts typically exceed $20,000.',
   },
 ]
 
@@ -169,7 +169,7 @@ export default function ChurchStudio() {
         '@type': 'PriceSpecification',
         minPrice: 10000,
         priceCurrency: 'USD',
-        description: 'Studio installation starting at $10,000',
+        description: 'From $10,000 for a minimal one-host setup before set design; about $15,000 for a typical solo build with design.',
       },
     },
   }
@@ -293,17 +293,21 @@ export default function ChurchStudio() {
                   <li key={item}>{item}</li>
                 ))}
               </ul>
+              <h3 className="cps-cost__title">What a Studio Build Costs</h3>
+              <p className="cps-cost__text">
+                $10,000 is the all-in total, our fee plus the equipment you purchase, for a minimal build: one host, one microphone, one camera, and no in-person guests. It does not include set design, and we almost never build at this level. A typical solo host build lands around $15,000 all in, and that figure includes design. Shows with two or more hosts typically exceed $20,000 all in. Commercial and multi-host builds are scoped at an on-site walkthrough. We do not sell equipment or mark it up; you buy directly from the custom list we prepare for your space.
+              </p>
             </div>
             <div className="cps-price fade-up fade-up-delay-1" ref={fadeRef}>
               <div className="cps-price__label">Studio Installation</div>
               <div className="cps-price__amount">
-                <span className="cps-price__from">Starting at</span>
+                <span className="cps-price__from">From</span>
                 <span className="cps-price__num">$10,000</span>
               </div>
               <p className="cps-price__note">
-                Where a project lands above that comes down to whether you are recording video, how many people
-                record at once, and how much acoustic work the room needs. You get a firm quote after a discovery
-                call, before anything is ordered.
+                For a minimal one-host setup, before set design. A typical solo build with design lands around
+                $15,000, and two or more hosts typically exceed $20,000. Your itemized Statement of Work follows the
+                on-site walkthrough, before anything is ordered.
               </p>
               <button type="button" className="btn btn-primary btn-lg cps-price__btn" onClick={openModal}>
                 Get a Firm Quote

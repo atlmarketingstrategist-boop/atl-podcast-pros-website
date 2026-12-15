@@ -88,8 +88,8 @@ const SLIDES = [
 
 const PRICING = [
   {
-    name: 'Starter Studio', badge: 'Perfect for solo creators', priceLabel: 'Starting from', price: '$10,000',
-    bullets: ['Single podcast setup', 'Quality microphone and camera', 'Basic lighting design', 'Cable management', 'Studio walkthrough'],
+    name: 'Starter Studio', badge: 'Minimal one-host setup', priceLabel: 'From', price: '$10,000',
+    bullets: ['One host, one microphone, one camera', 'No in-person guests', 'Basic lighting', 'Cable management', 'Studio walkthrough', 'Set design not included'],
     popular: false, btnFilled: false,
   },
   {
@@ -452,6 +452,9 @@ export default function SetupPage() {
                 </div>
               ))}
             </div>
+            <p className="su-head__sub su-price-note">
+              The $10,000 minimal build does not include set design, and we almost never build at that level. A typical solo host build lands around $15,000 all in with design included, and shows with two or more hosts typically exceed $20,000.
+            </p>
           </div>
         </section>
 

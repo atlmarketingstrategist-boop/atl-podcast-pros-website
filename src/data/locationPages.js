@@ -48,7 +48,7 @@ export const locationPages = [
     state: 'GA',
     heroHeading: 'In-Home Podcast Studio Setup in Decatur, GA',
     metaTitle: 'Podcast Studio Setup Decatur GA | ATL Podcast Pros',
-    metaDescription: 'Professional in-home podcast studio setup in Decatur, Georgia. ATL Podcast Pros installs your studio and manages your podcast. Starting at $10K. Book a free call.',
+    metaDescription: 'In-home podcast studio setup in Decatur, GA: from $10,000 for a minimal one-host setup before design; about $15,000 for a typical solo build with design.',
     intro: `Decatur is a vibrant community full of educators, entrepreneurs, faith leaders, and small business owners who are ready to share their voice with the world. ATL Podcast Pros serves the Decatur area with full in-home podcast studio installation and ongoing podcast management. We handle everything from equipment sourcing to launch day so you can focus entirely on your message.`,
     audienceDescription: 'Decatur educators, entrepreneurs, faith leaders, and small business owners',
     faqs: [
@@ -64,7 +64,7 @@ export const locationPages = [
     state: 'GA',
     heroHeading: 'In-Home Podcast Studio Setup in Marietta, GA',
     metaTitle: 'Podcast Studio Setup Marietta GA | ATL Podcast Pros',
-    metaDescription: 'Professional in-home podcast studio setup in Marietta, Georgia. ATL Podcast Pros installs your studio and manages your podcast. Starting at $10K. Book a free call.',
+    metaDescription: 'In-home podcast studio setup in Marietta, GA: from $10,000 for a minimal one-host setup before design; about $15,000 for a typical solo build with design.',
     intro: `Marietta is one of the most dynamic communities in Metro Atlanta, home to entrepreneurs, faith leaders, executives, and small business owners who are ready to build their platform. ATL Podcast Pros brings professional in-home podcast studio installation directly to Marietta so the community's thought leaders can record from home with professional results and zero technical knowledge required.`,
     audienceDescription: 'Marietta entrepreneurs, faith leaders, executives, and small business owners',
     faqs: [
@@ -80,7 +80,7 @@ export const locationPages = [
     state: 'GA',
     heroHeading: 'In-Home Podcast Studio Setup in Dunwoody, GA',
     metaTitle: 'Podcast Studio Setup Dunwoody GA | ATL Podcast Pros',
-    metaDescription: 'Professional in-home podcast studio setup in Dunwoody, Georgia. ATL Podcast Pros handles everything from installation to management. Starting at $10K.',
+    metaDescription: 'In-home podcast studio setup in Dunwoody, GA: from $10,000 for a minimal one-host setup before design; about $15,000 for a typical solo build with design.',
     intro: `Dunwoody is one of Metro Atlanta's premier business communities, home to corporate headquarters, financial professionals, healthcare executives, and entrepreneurs who understand the value of a strong content presence. ATL Podcast Pros installs professional in-home podcast studios throughout Dunwoody so the area's busiest professionals can record on their own schedule without ever leaving the comfort of their home.`,
     audienceDescription: 'Dunwoody corporate executives, financial professionals, healthcare leaders, and entrepreneurs',
     faqs: [
@@ -99,7 +99,7 @@ export const locationPages = [
     heroHeading: 'Podcast Studio Installation in Alpharetta, GA',
     heroSub: 'We have installed podcast studios in Alpharetta homes and offices. We design, source, install, configure, and launch your studio, then hand it off ready to record.',
     metaTitle: 'Podcast Studio Installation in Alpharetta, GA | Done for You',
-    metaDescription: 'Podcast studio installation in Alpharetta, GA for homes and offices. We design, install, and launch your show. Installs start at $10,000. Book a walkthrough.',
+    metaDescription: 'Podcast studio installation in Alpharetta, GA: from $10,000 for a minimal one-host setup before design; about $15,000 for a typical solo build with design.',
     intro: [
       `Alpharetta is one of Georgia's fastest-growing business communities, and ATL Podcast Pros has installed podcast studios here. Our Alpharetta builds are designed for professionals who want a studio that represents their business on camera without turning into a second job to run.`,
       `We design, source, install, configure, and launch. We do not sell equipment and we never mark it up. You buy directly from a custom equipment list written for your room, so the cost of every piece of hardware is visible to you. When the build is done, you have a one-click recording system, a show that is already set up for distribution, and the option to hand ongoing production to our team.`,
@@ -109,7 +109,7 @@ export const locationPages = [
     studiosText: 'We have installed studios in Alpharetta and build in homes, offices, churches, and commercial spaces. A home office build usually centers on acoustic treatment, camera positioning, and lighting that works with the windows you already have. An office or commercial build can involve more, and each of the items below is scoped on site rather than guessed at.',
     faqs: [
       { q: 'Have you installed podcast studios in Alpharetta?', a: 'Yes. ATL Podcast Pros has installed podcast studios in Alpharetta. We do not name our clients, so the best way to see what a build would look like for you is the on-site walkthrough of your own space.' },
-      { q: 'How much does a podcast studio installation in Alpharetta cost?', a: 'Installs start at $10,000. Room size, acoustics, electrical, and the number of cameras all change the scope, so we do not issue fixed-price quotes without seeing the space. The on-site consultation is $500 and is applied in full toward the project if you move forward.' },
+      { q: 'How much does a podcast studio installation in Alpharetta cost?', a: 'A minimal one-host install runs $10,000 all in, before set design, and we almost never build at that level. A typical solo build lands around $15,000 with design included, and shows with two or more hosts typically exceed $20,000. Room size, acoustics, electrical, and the number of cameras all change the scope, so we do not issue fixed-price quotes without seeing the space. The on-site consultation is $500 and is applied in full toward the project if you move forward.' },
       { q: 'Can you build the studio in my Alpharetta office instead of my home?', a: 'Yes. We build home, office, church, and commercial studios. Office and commercial builds can involve soundproofing and isolation work, window blackout, TV and confidence displays, multi-camera setups, dedicated electrical circuits, and live stream configurations, all scoped during the walkthrough.' },
       { q: 'Do I have to buy the equipment through you?', a: 'No. We do not sell equipment and never mark it up. After the walkthrough you receive a custom equipment list within 5 business days, and you buy directly from it.' },
       { q: 'What happens after my Alpharetta studio is installed?', a: 'We test everything, walk you through the system, train you on it, and leave you with a custom PDF Studio Owner\'s Manual. Your first episode is produced as part of the install. If you want ongoing help, management is optional at $698 or $1,098 per month.' },
@@ -143,7 +143,7 @@ export const locationPages = [
       { q: 'Do you serve Sandy Springs?', a: 'Yes. ATL Podcast Pros serves Sandy Springs and the surrounding metro Atlanta area. Every project starts with an on-site walkthrough at your home, office, or building.' },
       { q: 'Why do you charge for the on-site consultation?', a: 'The $500 professional consultation fee covers our time, expertise, and travel for the on-site assessment, and it is applied in full toward the project if you move forward. The walkthrough is real work: it produces your custom equipment list and the scope for your Statement of Work.' },
       { q: 'What do you look at during the walkthrough?', a: 'Four areas: the space (layout, ceiling height, fixtures, and light sources), the acoustics (ambient noise, echo, HVAC, and isolation), the technical setup (electrical, network, and existing equipment), and the visuals (natural light, windows, and camera sightlines).' },
-      { q: 'How long until I know what my Sandy Springs studio will cost?', a: 'Your custom equipment list arrives within 5 business days of the walkthrough. It is followed by a formal Statement of Work with itemized pricing, a payment schedule, a timeline, and an estimated completion date. Installs start at $10,000.' },
+      { q: 'How long until I know what my Sandy Springs studio will cost?', a: 'Your custom equipment list arrives within 5 business days of the walkthrough. It is followed by a formal Statement of Work with itemized pricing, a payment schedule, a timeline, and an estimated completion date. For reference, a minimal one-host build is $10,000 before set design, and a typical solo build with design is about $15,000.' },
       { q: 'Can I use equipment I already own?', a: 'Tell us what you have before the walkthrough. Existing equipment is part of the technical assessment, and the custom equipment list is built around what your room and your show actually need.' },
     ],
     relatedReading: [
@@ -194,7 +194,7 @@ export const locationPages = [
     heroHeading: 'Podcast Studio Installation in Milton, GA',
     heroSub: 'We have installed podcast studios in Milton. Home studios are built around your room\'s acoustics, natural light, and camera sightlines.',
     metaTitle: 'Podcast Studio Installation in Milton, GA | In-Home Studios',
-    metaDescription: 'We have installed podcast studios in Milton, GA. Home studios designed around your room\'s acoustics, light, and camera angles. Installs start at $10,000.',
+    metaDescription: 'Podcast studios installed in Milton, GA: from $10,000 for a minimal one-host setup before design; about $15,000 for a typical solo build with design.',
     intro: [
       `ATL Podcast Pros has installed podcast studios in Milton. We design, source, install, configure, and launch, so what you end up with is a working show rather than a pile of equipment to figure out on your own.`,
       `Home studios are where most of the real decisions are hidden. A room can look perfect and still have HVAC noise, hard surfaces that create echo, or a large window that changes the light every hour. Our walkthrough is built to catch those issues before anything is purchased, and the build is designed around the room you have rather than a generic kit.`,
@@ -208,7 +208,7 @@ export const locationPages = [
       { q: 'My room has big windows. Is that a problem?', a: 'Not necessarily. Natural light and window placement are part of the visual assessment during the walkthrough, along with camera sightlines. Depending on the room, the plan may work with the windows or include window blackout, and lighting is part of every install.' },
       { q: 'How do you deal with echo and HVAC noise in a home?', a: 'Acoustics are one of the four areas we assess on site: ambient noise, echo, HVAC, and isolation. Acoustic treatment is included in every install and is planned around what we find in your room.' },
       { q: 'Do I need technical experience to run a home studio?', a: 'No. Every install includes a one-click recording system, a technical walkthrough and training, and a custom PDF Studio Owner\'s Manual you can come back to whenever you need it.' },
-      { q: 'What does a Milton home studio cost?', a: 'Installs start at $10,000, and we do not issue fixed-price quotes without seeing the space. The $500 on-site consultation covers our time, expertise, and travel, and it is applied in full toward your project if you move forward.' },
+      { q: 'What does a Milton home studio cost?', a: 'A minimal one-host build is $10,000 all in before set design, and a typical solo build with design lands around $15,000. We do not issue fixed-price quotes without seeing the space. The $500 on-site consultation covers our time, expertise, and travel, and it is applied in full toward your project if you move forward.' },
     ],
     relatedReading: [
       { to: '/locations/podcast-studio-setup-alpharetta', label: 'Podcast studio installation in Alpharetta' },
@@ -240,7 +240,7 @@ export const locationPages = [
       { q: 'Can you build a podcast studio in a commercial space?', a: 'Yes. Commercial builds can involve soundproofing and isolation work, window blackout, TV and confidence displays, multi-camera setups, dedicated electrical circuits, and live stream configurations. All of it is scoped on site.' },
       { q: 'Can you set up live streaming in Cumming?', a: 'Yes. Live stream configurations are part of what we scope for commercial builds, along with multi-camera setups and confidence displays, so the plan matches how your show will actually run.' },
       { q: 'What does the electrical and network check involve?', a: 'The technical part of the walkthrough looks at electrical capacity, network access, and existing equipment. Some commercial builds need dedicated electrical circuits, and that is identified and scoped before the Statement of Work is written.' },
-      { q: 'When will I know the full scope and price?', a: 'Your custom equipment list arrives within 5 business days of the walkthrough, followed by a formal Statement of Work with itemized pricing, a payment schedule, a timeline, and an estimated completion date. Installs start at $10,000.' },
+      { q: 'When will I know the full scope and price?', a: 'Your custom equipment list arrives within 5 business days of the walkthrough, followed by a formal Statement of Work with itemized pricing, a payment schedule, a timeline, and an estimated completion date. Commercial and multi-host builds are scoped at the walkthrough. For reference, a minimal one-host build is $10,000 before set design, and a typical solo build with design is about $15,000.' },
     ],
     relatedReading: [
       { to: '/locations/podcast-studio-setup-alpharetta', label: 'Podcast studio installation in Alpharetta' },
@@ -272,7 +272,7 @@ export const locationPages = [
       { q: 'Do you help launch the podcast, or only install the studio?', a: 'Both. The install includes show identity and cover art, an intro and outro, hosting and RSS setup, and distribution to Apple Podcasts, Spotify, and major platforms. Your first episode is produced as part of the build.' },
       { q: 'What is the Studio Owner\'s Manual?', a: 'It is a custom PDF written for your studio. Along with the technical walkthrough and training at handoff, it gives you a reference for running your one-click recording system on your own.' },
       { q: 'Can you keep producing episodes after launch?', a: 'Yes, if you want us to. Ongoing management is optional after the install and runs $698 or $1,098 per month. If you would rather produce the show yourself, the training and your Studio Owner\'s Manual are there to make that possible.' },
-      { q: 'What does it cost to get started in Johns Creek?', a: 'The first step is a $500 on-site consultation, applied in full toward your project if you move forward. Installs start at $10,000, and your formal Statement of Work lays out itemized pricing, a payment schedule, and an estimated completion date.' },
+      { q: 'What does it cost to get started in Johns Creek?', a: 'The first step is a $500 on-site consultation, applied in full toward your project if you move forward. A minimal one-host build is $10,000 before set design, a typical solo build with design is about $15,000, and your formal Statement of Work lays out itemized pricing, a payment schedule, and an estimated completion date.' },
     ],
     relatedReading: [
       { to: '/locations/podcast-studio-setup-alpharetta', label: 'Podcast studio installation in Alpharetta' },

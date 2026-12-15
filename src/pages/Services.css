@@ -330,3 +330,21 @@
     margin-top: 24px;
   }
 }
+
+.service-block__cost {
+  margin-top: 32px;
+  padding: 22px 24px;
+  border-left: 3px solid var(--color-primary);
+  background: rgba(166, 30, 49, 0.04);
+  border-radius: 4px;
+}
+
+.service-block__cost h3 {
+  margin-bottom: 10px;
+}
+
+.service-block__cost p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--color-text-muted);
+}

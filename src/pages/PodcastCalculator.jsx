@@ -261,7 +261,7 @@ export default function PodcastCalculator() {
                   ${animLow.toLocaleString()} to ${animHigh.toLocaleString()}
                 </div>
                 <p className="pc-result__sub">
-                  This estimate includes professional installation, equipment sourcing, setup, calibration, and your first episode launch. No hidden fees.
+                  This estimate includes professional installation, equipment sourcing, setup, calibration, and your first episode launch. No hidden fees. Set design is not included at the $10,000 minimum; a typical solo build with design lands around $15,000.
                 </p>
 
                 <div className="pc-tier">

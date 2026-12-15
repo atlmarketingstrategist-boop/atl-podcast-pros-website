@@ -89,7 +89,11 @@ const faqs = [
   },
   {
     q: 'Can you give me a quote without visiting my space?',
-    a: 'No. An accurate quote cannot be produced without the walkthrough, so we do not issue fixed-price quotes without seeing the space. For context, complete studio installations start at $10,000.',
+    a: 'No. An accurate quote cannot be produced without the walkthrough, so we do not issue fixed-price quotes without seeing the space. For context, a minimal one-host build is $10,000 all in before set design, and a typical solo build with design lands around $15,000.',
+  },
+  {
+    q: 'How much does a podcast studio cost?',
+    a: '$10,000 is the all-in total, our fee plus the equipment you purchase, for a minimal build: one host, one microphone, one camera, and no in-person guests. It does not include set design, and we almost never build at this level. A typical solo host build lands around $15,000 all in, and that figure includes design. Shows with two or more hosts typically exceed $20,000 all in. Commercial and multi-host builds are scoped at an on-site walkthrough. We do not sell equipment or mark it up; you buy directly from the custom list we prepare for your space.',
   },
   {
     q: 'What do I receive after the consultation, and when?',
@@ -250,7 +254,7 @@ export default function ConsultationPage() {
                 The on-site consultation is $500. It is a professional consultation fee that covers our time, expertise, and travel for the assessment.
               </p>
               <p>
-                If you move forward with your project, the full $500 is applied toward it. Complete studio installations start at $10,000, and your Statement of Work shows exactly where your build lands once we have seen the space.
+                If you move forward with your project, the full $500 is applied toward it. Your Statement of Work shows exactly where your build lands once we have seen the space.
               </p>
             </div>
             <div className="cons-fee__badge" aria-hidden="true">
@@ -258,6 +262,19 @@ export default function ConsultationPage() {
               <span className="cons-fee__label">Applied in full toward your project</span>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Studio cost */}
+      <section className="section section-neutral cons-tight-top">
+        <div className="container cons-narrow fade-up" ref={fadeRef}>
+          <div className="section-heading-wrap">
+            <span className="section-eyebrow">Studio Pricing</span>
+            <h2>What a Studio Build Costs</h2>
+          </div>
+          <p>
+            $10,000 is the all-in total, our fee plus the equipment you purchase, for a minimal build: one host, one microphone, one camera, and no in-person guests. It does not include set design, and we almost never build at this level. A typical solo host build lands around $15,000 all in, and that figure includes design. Shows with two or more hosts typically exceed $20,000 all in. Commercial and multi-host builds are scoped at an on-site walkthrough. We do not sell equipment or mark it up; you buy directly from the custom list we prepare for your space.
+          </p>
         </div>
       </section>
 

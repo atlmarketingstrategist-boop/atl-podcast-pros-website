@@ -132,7 +132,7 @@ export const blogPosts = [
 
 <h3>Done-for-You Installation from ATL Podcast Pros</h3>
 
-<p>For busy professionals who want a broadcast-quality show without becoming an audio engineer, a done-for-you installation is the path of least resistance. This is exactly what our team specializes in. We design, build, and install a complete podcast studio right in your own home, handling the equipment selection, acoustic treatment, cabling, and software configuration so everything is ready the moment you sit down. Our in-home studio installations start at $10,000, and you can see exactly what the process looks like on our <a href="/how-it-works">how it works</a> page. The value is not just the gear. It is skipping the learning curve entirely, avoiding costly mistakes, and having a professional setup that produces consistent results from your very first episode. For anyone whose time is better spent leading their business than debugging microphone drivers, this is the option that removes every excuse.</p>
+<p>For busy professionals who want a broadcast-quality show without becoming an audio engineer, a done-for-you installation is the path of least resistance. This is exactly what our team specializes in. We design, build, and install a complete podcast studio right in your own home, handling the equipment selection, acoustic treatment, cabling, and software configuration so everything is ready the moment you sit down. A minimal one-host build runs $10,000 all in, before set design, while a typical solo build with design lands around $15,000. You can see exactly what the process looks like on our <a href="/how-it-works">how it works</a> page. The value is not just the gear. It is skipping the learning curve entirely, avoiding costly mistakes, and having a professional setup that produces consistent results from your very first episode. For anyone whose time is better spent leading their business than debugging microphone drivers, this is the option that removes every excuse.</p>
 
 <h2>Step 5: Recording and Editing Software Options</h2>
 
@@ -238,7 +238,7 @@ export const blogPosts = [
 
 <h3>How much does it cost to start a podcast?</h3>
 
-<p>The cost of starting a podcast spans a wide range depending on the path you choose. A bare-bones setup with a quality USB microphone, headphones, and free software can get you started for a few hundred dollars. Renting a professional studio in Atlanta runs $75 to $200 per hour, which suits occasional recording. A complete done-for-you in-home studio installation from our team starts at $10,000 and includes everything designed, built, and configured for you. For a detailed breakdown of the numbers at every level, our guide to podcast studio setup cost in 2026 lays it all out clearly.</p>
+<p>The cost of starting a podcast spans a wide range depending on the path you choose. A bare-bones setup with a quality USB microphone, headphones, and free software can get you started for a few hundred dollars. Renting a professional studio in Atlanta runs $75 to $200 per hour, which suits occasional recording. A done-for-you in-home studio from our team runs $10,000 all in for a minimal one-host build before set design, and a typical solo build with design lands around $15,000, with everything built and configured for you. For a detailed breakdown of the numbers at every level, our guide to podcast studio setup cost in 2026 lays it all out clearly.</p>
 
 <h3>How long does it take to set up a podcast?</h3>
 
@@ -415,7 +415,7 @@ export const blogPosts = [
 
 <h3>A Fully Managed Studio in Your Home</h3>
 
-<p>We source and install all of the equipment for our clients. That means we select the right microphones, interface or console, headphones, camera, lighting, and acoustic treatment for your specific room, budget, and goals, then we install and configure all of it in your home so it works reliably from day one. Our in-home installations start at $10,000, and that investment buys a complete, professionally tuned studio plus the confidence that every session will sound consistent without you touching a single setting. You can see the full scope of what we offer on our <a href="/services">services page</a>.</p>
+<p>We source and install all of the equipment for our clients. That means we select the right microphones, interface or console, headphones, camera, lighting, and acoustic treatment for your specific room, budget, and goals, then we install and configure all of it in your home so it works reliably from day one. A minimal one-host install runs $10,000 all in, before set design, and a typical solo build with design lands around $15,000. Either way, the investment buys a professionally tuned studio plus the confidence that every session will sound consistent without you touching a single setting. You can see the full scope of what we offer on our <a href="/services">services page</a>.</p>
 
 <h3>Ongoing Management, Not Just Setup</h3>
 
@@ -1382,7 +1382,7 @@ export const blogPosts = [
       <p>Not every ministry needs a podcast, but any faith leader with a consistent teaching or sermon practice has content that an audience beyond their congregation wants to hear. Podcasting turns a Sunday message into a resource that can be accessed any time, anywhere in the world. For ministries looking to grow their reach and serve people who cannot physically attend, a podcast is one of the most effective tools available.</p>
 
       <h3>How much does it cost to launch a podcast for a church or ministry?</h3>
-      <p>A professional done-for-you podcast studio installation for a faith leader or ministry starts at $10,000 with ATL Podcast Pros. This covers everything from equipment to installation to your first episode launch. Ongoing management, which includes editing, distribution, and social content, starts at $698 per month. Many faith leaders find that the investment is comparable to other ministry outreach expenses and reaches a far larger audience.</p>
+      <p>With ATL Podcast Pros, a minimal one-host studio for a faith leader or ministry runs $10,000 all in, covering equipment through installation and your first episode launch, but not set design. A typical solo build with design lands around $15,000, and shows with two or more hosts typically exceed $20,000. Ongoing management, which includes editing, distribution, and social content, starts at $698 per month. Many faith leaders find that the investment is comparable to other ministry outreach expenses and reaches a far larger audience.</p>
 
       <h3>How long does it take to launch a podcast for a church?</h3>
       <p>With ATL Podcast Pros, the studio installation is typically completed in a single day. The full launch process, including creative assets, platform setup, SEO copy, and first episode production, is completed within the first few weeks of the partnership. Most of our faith leader clients go from our first conversation to a live, distributed podcast within 30 to 45 days.</p>
@@ -1429,15 +1429,15 @@ export const blogPosts = [
 
       <h2>The One-Time Investment Alternative</h2>
 
-      <p>A permanent, professional in-home studio is a one-time investment. With ATL Podcast Pros, a done-for-you in-home podcast studio setup starts at $10,000. That single number covers equipment sourcing, full installation, acoustic calibration, and hands-on training, and after it is paid you never pay a studio fee again. The exact figure depends on your room, your equipment tier, and the scope of the build, and we give you a firm quote before any commitment. For a deeper breakdown of what drives that number, see our guide on <a href="/blog/podcast-studio-setup-cost-2026">podcast studio setup cost in 2026</a>.</p>
+      <p>A permanent, professional in-home studio is a one-time investment. With ATL Podcast Pros, a minimal one-host studio (one host, one microphone, one camera, no in-person guests) runs $10,000 all in, covering our fee and the equipment you purchase, but not set design. A typical solo build with design lands around $15,000, and shows with two or more hosts typically exceed $20,000. After it is paid you never pay a studio fee again. The exact figure depends on your room, your equipment tier, and the scope of the build, and we give you a firm quote before any commitment. For a deeper breakdown of what drives that number, see our guide on <a href="/blog/podcast-studio-setup-cost-2026">podcast studio setup cost in 2026</a>.</p>
 
       <p>The contrast is straightforward. Rental is a meter that runs forever. Ownership is a fixed cost that ends. The only real question is how quickly the fixed cost catches up to the meter, and for most consistent podcasters the answer surprises them.</p>
 
       <h2>The Break-Even Calculation</h2>
 
-      <p>Take our midrange renter spending about $750 a month. Against a $10,000 one-time studio, they reach break-even in roughly thirteen to fourteen months. The higher-volume renter spending $1,000 or more a month breaks even in ten to twelve months. Even a lighter renter spending $500 a month crosses over inside of two years. Across the range of real recording habits we see in Atlanta, most clients break even somewhere between twelve and eighteen months.</p>
+      <p>Take our midrange renter spending about $750 a month. Against the $10,000 minimal one-host build, which does not include set design, they reach break-even in roughly thirteen to fourteen months. Against a typical $15,000 solo build with design, break-even comes at about twenty months. The higher-volume renter spending $1,000 or more a month breaks even in ten to fifteen months, depending on the build. A lighter renter spending $500 a month crosses over in about twenty months against the minimal build and about thirty months against a typical solo build. The more often you record, the sooner the studio pays for itself.</p>
 
-      <p>After that break-even point, the comparison stops being close. Every month of ownership is effectively free recording, while every month of renting is another few hundred to a thousand dollars gone. Over a three-year horizon, the renter has spent $27,000 or more and owns nothing. The owner spent $10,000 once and has recorded freely for two of those three years. We walk through this same logic in more detail in our companion piece on <a href="/blog/renting-vs-building-podcast-studio">renting vs. building a podcast studio</a>.</p>
+      <p>After that break-even point, the comparison stops being close. Every month of ownership is effectively free recording, while every month of renting is another few hundred to a thousand dollars gone. Over a three-year horizon, the renter has spent $27,000 or more and owns nothing. The owner of a typical solo build spent about $15,000 once, design included, and has recorded freely for more than a year of that span. We walk through this same logic in more detail in our companion piece on <a href="/blog/renting-vs-building-podcast-studio">renting vs. building a podcast studio</a>.</p>
 
       <h2>The Costs Rental Never Shows You</h2>
 
@@ -1463,7 +1463,7 @@ export const blogPosts = [
 
       <h2>The ATL Podcast Pros Model</h2>
 
-      <p>Our model is simple by design. We provide a one-time in-home studio setup starting at $10,000. We source and install everything, calibrate your audio and video, and lock every setting so recording takes one button. There are no ongoing rental fees, ever. If you want us to handle production too, our optional management plans cover editing, distribution, show notes, and social clips so you focus only on showing up and talking. You can read the full overview in our guide to <a href="/blog/in-home-podcast-studio-setup-atlanta">in-home podcast studio setup in Atlanta</a>.</p>
+      <p>Our model is simple by design. We provide a one-time in-home studio setup: $10,000 all in for a minimal one-host build before set design, and about $15,000 for a typical solo build with design. We source and install everything, calibrate your audio and video, and lock every setting so recording takes one button. There are no ongoing rental fees, ever. If you want us to handle production too, our optional management plans cover editing, distribution, show notes, and social clips so you focus only on showing up and talking. You can read the full overview in our guide to <a href="/blog/in-home-podcast-studio-setup-atlanta">in-home podcast studio setup in Atlanta</a>.</p>
 
       <h2>Frequently Asked Questions</h2>
 
@@ -1471,10 +1471,10 @@ export const blogPosts = [
       <p>Professional podcast studio rental in Atlanta typically runs from $75 to $200 per hour depending on the space and whether an engineer is included. A podcaster recording two to four episodes a month usually spends between $500 and $1,000 per month, which adds up to roughly $9,000 to $12,000 per year with nothing owned at the end.</p>
 
       <h3>Is it better to rent or own a podcast studio?</h3>
-      <p>For a one-time project, renting is cheaper and lower risk. For an ongoing show recorded regularly, owning a permanent studio is almost always the better decision. A one-time in-home setup starting at $10,000 eliminates recurring fees, removes the friction that causes most shows to stop publishing, and pays for itself within twelve to eighteen months for most consistent podcasters.</p>
+      <p>For a one-time project, renting is cheaper and lower risk. For an ongoing show recorded regularly, owning a permanent studio is almost always the better decision. A one-time in-home setup, from $10,000 for a minimal one-host build before set design or about $15,000 for a typical solo build with design, eliminates recurring fees, removes the friction that causes most shows to stop publishing, and pays for itself over time for consistent podcasters.</p>
 
       <h3>How long does it take to break even on a home podcast studio?</h3>
-      <p>Most ATL Podcast Pros clients break even within twelve to eighteen months compared to what they would have spent renting. A podcaster spending around $750 a month on rental reaches break-even in about thirteen to fourteen months against a $10,000 studio, and every month after that is effectively free recording.</p>
+      <p>It depends on how often you record and what you build. A podcaster spending around $750 a month on rental reaches break-even in about thirteen to fourteen months against the $10,000 minimal one-host build, which excludes set design, and in about twenty months against a typical $15,000 solo build with design. Every month after that is effectively free recording.</p>
 
       <h2>Ready to Stop Renting?</h2>
       <p>If you are done paying for studios you do not keep, we can help. Book a free 20-minute intro call and we will walk through your goals, your space, and exactly what a permanent in-home studio would look like for you. No pressure and no commitment, just a clear picture of the numbers.</p>
@@ -1552,7 +1552,7 @@ export const blogPosts = [
       <p>The key is a done-for-you production model. When a team handles the studio, the technology, the editing, the distribution, and the social clips, the executive's only commitment is the recording itself, often just a couple of hours a month. With a permanent studio installed in your own office or home, there is no commute and no scheduling, so recording fits into the gaps in a demanding calendar.</p>
 
       <h3>What does executive podcast production cost?</h3>
-      <p>A professional in-home studio setup with ATL Podcast Pros starts at $10,000 as a one-time investment covering equipment, installation, calibration, and training. Optional ongoing management, which includes editing, distribution, show notes, and social clips, is available on monthly plans. We provide a firm quote after a free intro call so there are no surprises.</p>
+      <p>A minimal one-host in-home studio with ATL Podcast Pros runs $10,000 all in as a one-time investment, covering our fee and the equipment you purchase, but not set design. A typical solo build with design lands around $15,000, and shows with two or more hosts typically exceed $20,000. Optional ongoing management, which includes editing, distribution, show notes, and social clips, is available on monthly plans. Your itemized Statement of Work follows the on-site walkthrough, so there are no surprises.</p>
 
       <h2>Ready to Build Your Platform?</h2>
       <p>If you are an Atlanta executive ready to turn your expertise into authority, we can build the studio and handle the production so you only have to show up and talk. Book a free 20-minute intro call and we will map out exactly what your show could look like. No pressure, just a clear plan.</p>
@@ -1771,7 +1771,7 @@ export const blogPosts = [
 
       <p>The hourly math has a clear answer, and we have run it in full elsewhere rather than repeat it here: our guide to <a href="/blog/podcast-studio-rental-vs-ownership-atlanta">podcast studio rental vs. ownership in Atlanta</a> works through the per-session costs, the annual totals, and the break-even point against a one-time build. The short version is that a weekly show spends enough on hourly bookings within the first year or two to have paid for a permanent studio instead, with nothing owned at the end.</p>
 
-      <p>What matters more for this page is what sits on the other side of that comparison. A professional in-home podcast studio installation in Atlanta starts at $10,000 as a one-time investment, fully equipped with broadcast-quality microphones, an audio interface, acoustic treatment, a professional camera, studio lighting, and full cable management. Ongoing production management, if you want us to carry it, runs $698 or $1,098 per month. Once the studio is installed there are no booking windows and no hourly charges, and the cost per episode falls with every recording you make. For the full breakdown of what moves that install number, see <a href="/blog/podcast-studio-setup-cost-2026">what a podcast studio setup costs in 2026</a>.</p>
+      <p>What matters more for this page is what sits on the other side of that comparison. A professional in-home podcast studio installation in Atlanta is a one-time investment: $10,000 all in for a minimal one-host build with one microphone and one camera, before set design, and about $15,000 for a typical solo build with design. Both come with acoustic treatment, studio lighting, and full cable management. Ongoing production management, if you want us to carry it, runs $698 or $1,098 per month. Once the studio is installed there are no booking windows and no hourly charges, and the cost per episode falls with every recording you make. For the full breakdown of what moves that install number, see <a href="/blog/podcast-studio-setup-cost-2026">what a podcast studio setup costs in 2026</a>.</p>
 
       <p>Over a 12-month period, most of our Atlanta clients find that their in-home studio pays for itself compared to what they would have spent on hourly bookings. Over two or three years, the gap widens considerably.</p>
 
@@ -1874,7 +1874,7 @@ export const blogPosts = [
 
       <h3>What does a professional in-home podcast studio setup cost in Atlanta?</h3>
 
-      <p>A complete professional podcast studio installation in Atlanta starts at $10,000. That covers broadcast-quality microphones, an audio interface, acoustic treatment, a professional camera, studio lighting, cable management, and full installation and calibration by our team. Where a specific project lands above that depends mostly on whether you are recording video, how many people sit at the table, and how much acoustic work your room needs. It is a one-time investment with no recurring studio fees, and we provide a firm quote after your free discovery call so there are no surprises. Ongoing production management is separate, at $698 or $1,098 per month.</p>
+      <p>A minimal one-host installation in Atlanta runs $10,000 all in: one host, one microphone, one camera, no in-person guests, and no set design. We almost never build at that level. A typical solo build lands around $15,000 all in with design included, and shows with two or more hosts typically exceed $20,000. Where a specific project lands depends mostly on whether you are recording video, how many people sit at the table, and how much acoustic work your room needs. It is a one-time investment with no recurring studio fees, and your itemized Statement of Work follows the on-site walkthrough so there are no surprises. Ongoing production management is separate, at $698 or $1,098 per month.</p>
 
       <h3>How long does the studio installation take?</h3>
 
@@ -1892,7 +1892,7 @@ export const blogPosts = [
       <p>ATL Podcast Pros is Atlanta's leading done-for-you in-home podcast studio setup service. We design, install, and manage professional podcast studios inside your home or office so you can record with one button. No tech knowledge required. Serving Buckhead, Midtown, Decatur, Sandy Springs, Alpharetta, and all of Metro Atlanta.</p>
 
       <h3>How much does podcast studio setup cost in Atlanta?</h3>
-      <p>In-home podcast studio setup in Atlanta starts at $10,000 with ATL Podcast Pros. This includes a full professional installation completed in one day, equipment sourcing guidance, acoustic calibration, and hands-on training.</p>
+      <p>With ATL Podcast Pros, in-home podcast studio setup in Atlanta is $10,000 for a minimal one-host setup before design, and about $15,000 for a typical solo build with design. Every build includes a full professional installation completed in one day, equipment sourcing guidance, acoustic calibration, and hands-on training.</p>
 
       <h3>Do you offer podcast studio rental in Atlanta?</h3>
       <p>We do not offer hourly rental. ATL Podcast Pros installs a permanent professional studio inside your own home or office. This means you record any time you want with no booking friction, no travel, and no hourly fees. Most clients break even compared to rental costs within 12 to 18 months.</p>
@@ -2121,7 +2121,7 @@ export const blogPosts = [
     readTime: '7 min read',
     image: '/assets/images/blog-default.jpg',
     metaTitle: 'Podcast Studio Setup Cost in 2026: DIY vs Done-For-You',
-    metaDescription: 'What a podcast studio actually costs in 2026, from DIY gear tiers to a done-for-you install starting at $10,000. See exactly what moves the price.',
+    metaDescription: 'What a podcast studio actually costs in 2026, from DIY gear tiers to a done-for-you install from $10,000 before design. See exactly what moves the price.',
     content: `
       <p>One of the first questions every new podcaster asks is simple: how much is this going to cost? The honest answer is that it depends entirely on what kind of studio you are building and what level of quality you need to support your goals. But there are clear price tiers, and knowing where each one lands will save you from both overspending and under-investing.</p>
 
@@ -2182,7 +2182,9 @@ export const blogPosts = [
 
       <h2>What Does a Professional Done-for-You Studio Cost?</h2>
 
-      <p>At ATL Podcast Pros, a complete done-for-you installation starts at $10,000. That figure covers the whole project rather than a parts list: design for your specific room, equipment sourcing and purchasing, acoustic treatment, camera and lighting setup, cable management, full installation, calibration of the entire signal chain, and hands-on training before we leave. You get a firm quote after the discovery call, so the number is settled before anything is ordered.</p>
+      <p>At ATL Podcast Pros, $10,000 is the all-in figure, our fee plus the equipment you purchase, for a minimal build: one host, one microphone, one camera, and no in-person guests. It does not include set design, and we almost never build at that level. A typical solo host build lands around $15,000 all in, and that figure includes design. Shows with two or more hosts typically exceed $20,000 all in.</p>
+
+      <p>Every build covers the whole project rather than a parts list: a plan for your specific room, a custom equipment list you buy from directly (we do not sell equipment or mark it up), acoustic treatment, camera and lighting setup, cable management, full installation, calibration of the entire signal chain, and hands-on training before we leave. Your itemized Statement of Work follows the on-site walkthrough, so the number is settled before anything is ordered.</p>
 
       <p>Ongoing management is priced separately at $698 per month or $1,098 per month, depending on how much of the production you want us to carry. Management covers the work that happens after you stop talking: editing, mixing, show notes, descriptions, thumbnails, distribution to every major platform, and channel management. There are no long-term contracts, and you keep full ownership of everything we produce.</p>
 
@@ -2190,7 +2192,7 @@ export const blogPosts = [
 
       <h2>What Changes the Price</h2>
 
-      <p>Every install starts at $10,000, and where a specific project lands above that comes down to a handful of decisions. These are the levers that matter, in rough order of impact.</p>
+      <p>The $10,000 minimal build, which excludes set design, is the floor, and where a specific project lands above it comes down to a handful of decisions. These are the levers that matter, in rough order of impact.</p>
 
       <h3>Audio Only or Audio Plus Video</h3>
       <p>An audio-only studio is the simplest build. Adding video means cameras, lighting, framing, and the set design behind you, and each of those is both a hardware cost and a design decision. Video is the single largest factor in where a project lands.</p>
@@ -2211,14 +2213,24 @@ export const blogPosts = [
 
       <p>Everything above applies nationally. If you are building in metro Atlanta, a few local factors are worth knowing before you set a budget.</p>
 
+      <div class="post-summary">
+        <p class="post-summary__label">What a studio build costs in Atlanta</p>
+        <ul>
+          <li><strong>$10,000 all in:</strong> our fee plus the equipment you purchase, for a minimal build with one host, one microphone, one camera, and no in-person guests. It does not include set design, and we almost never build at this level.</li>
+          <li><strong>About $15,000 all in:</strong> a typical solo host build, and that figure includes design.</li>
+          <li><strong>Over $20,000 all in:</strong> typical for shows with two or more hosts.</li>
+          <li><strong>Commercial and multi-host builds</strong> are scoped at the on-site walkthrough. We do not sell equipment or mark it up.</li>
+        </ul>
+      </div>
+
       <h3>Why Atlanta Costs Differ From National Averages</h3>
       <p>Podcast studio setup in Atlanta tends to sit at the higher end of national averages, and there are real reasons for that. Atlanta has a mature professional services market, so the clients commissioning studios, including executives, faith leaders, real estate professionals, and healthcare leaders, expect a result that matches their brand. Home values across many Atlanta neighborhoods support dedicated studio spaces, which raises the ceiling on what a build can include. And the local content and media ecosystem is sophisticated, so audience expectations for production quality are high. In short, the market rewards doing it right, which nudges the professional tier upward compared to a national average that includes many lower-cost regions.</p>
 
       <h3>Renting vs Owning in Atlanta</h3>
-      <p>Atlanta podcast studio rentals typically run $75 to $200 per hour. For anyone recording every week, that hourly meter runs every month, and at the end of the year you own nothing. A permanent home studio replaces that recurring cost with a one-time build that starts at $10,000, and after it is installed you record any time with no booking window, no commute, and no hourly charge. For consistent podcasters, the owned studio typically pays for itself within the first year or so compared to renting. We break this comparison down in detail in our guide on <a href="/blog/podcast-studio-rental-vs-ownership-atlanta">podcast studio rental vs. ownership in Atlanta</a>.</p>
+      <p>Atlanta podcast studio rentals typically run $75 to $200 per hour. For anyone recording every week, that hourly meter runs every month, and at the end of the year you own nothing. A permanent home studio replaces that recurring cost with a one-time build, from $10,000 for a minimal one-host setup before design or about $15,000 for a typical solo build with design, and after it is installed you record any time with no booking window, no commute, and no hourly charge. For consistent podcasters, the owned studio pays for itself over time compared to renting, and sooner the more often you record. We break this comparison down in detail in our guide on <a href="/blog/podcast-studio-rental-vs-ownership-atlanta">podcast studio rental vs. ownership in Atlanta</a>.</p>
 
       <h3>Where We Install Across Atlanta</h3>
-      <p>Our team installs studios throughout the metro area. We build for executives and professionals in <a href="/locations/podcast-studio-setup-buckhead">Buckhead</a> who want a broadcast-quality studio without leaving the neighborhood, and for creatives, consultants, and thought leaders in <a href="/locations/podcast-studio-setup-midtown-atlanta">Midtown Atlanta</a> who want a branded studio inside their condo or office. Wherever you are in Atlanta, we come to you, design the studio around your space, and provide a firm quote after an in-person visit. See how <a href="/blog/in-home-podcast-studio-setup-atlanta">in-home podcast studio installation works across metro Atlanta</a>.</p>
+      <p>Our team installs studios throughout the metro area. We serve executives and professionals in <a href="/locations/podcast-studio-setup-buckhead">Buckhead</a> who want a broadcast-quality studio without leaving the neighborhood, and for creatives, consultants, and thought leaders in <a href="/locations/podcast-studio-setup-midtown-atlanta">Midtown Atlanta</a> who want a branded studio inside their condo or office. Wherever you are in Atlanta, we come to you, design the studio around your space, and issue an itemized Statement of Work after the on-site walkthrough. See how <a href="/blog/in-home-podcast-studio-setup-atlanta">in-home podcast studio installation works across metro Atlanta</a>.</p>
 
       <h2>Where to Start</h2>
 
@@ -2229,7 +2241,7 @@ export const blogPosts = [
       <h2>Frequently Asked Questions</h2>
 
       <h3>How much does a podcast studio setup cost in 2026?</h3>
-      <p>Podcast studio costs in 2026 fall into four broad tiers if you are buying the equipment yourself: a starter DIY setup runs roughly $300 to $600, an intermediate setup $1,000 to $2,500, a professional setup $3,000 to $7,000, and a full broadcast studio $8,000 to $20,000 or more. Those are equipment figures only. A complete done-for-you installation with ATL Podcast Pros starts at $10,000 and includes design, sourcing, acoustic treatment, installation, calibration, and training, with a firm quote provided before any commitment.</p>
+      <p>Podcast studio costs in 2026 fall into four broad tiers if you are buying the equipment yourself: a starter DIY setup runs roughly $300 to $600, an intermediate setup $1,000 to $2,500, a professional setup $3,000 to $7,000, and a full broadcast studio $8,000 to $20,000 or more. Those are equipment figures only. A done-for-you installation with ATL Podcast Pros runs $10,000 all in for a minimal one-host build, which does not include set design, and about $15,000 for a typical solo build with design included. Shows with two or more hosts typically exceed $20,000. Every build includes acoustic treatment, installation, calibration, and training, with an itemized Statement of Work provided before any commitment.</p>
 
       <h3>What is included in a done-for-you podcast studio setup?</h3>
       <p>A done-for-you studio setup includes equipment sourcing, acoustic treatment, cable management, camera setup, lighting, full installation, and final tuning, along with hands-on training so you can record with one button. The goal is that on day one you sit down, press record, and sound professional without touching a technical setting.</p>
@@ -2238,7 +2250,7 @@ export const blogPosts = [
       <p>For anyone building a podcast to support a business or brand, yes. A setup that represents your brand from day one avoids the hidden cost of reworking cheap equipment six months later, both in dollars and in listener perception. For a one-time hobby project, a lower tier makes more sense. The right tier depends on whether you are testing an idea or building a content channel.</p>
 
       <h3>How much does a podcast studio setup cost in Atlanta?</h3>
-      <p>A professional done-for-you in-home podcast studio setup in Atlanta starts at $10,000 with ATL Podcast Pros. This covers equipment sourcing, full installation, acoustic calibration, and hands-on training so you record with one button. The final investment depends on room size, equipment tier, and scope, and we provide a firm quote after an in-person visit.</p>
+      <p>In Atlanta, a minimal one-host studio with ATL Podcast Pros runs $10,000 all in, our fee plus the equipment you purchase, and it does not include set design. A typical solo build lands around $15,000 with design included, and shows with two or more hosts typically exceed $20,000. The final investment depends on room size, equipment tier, and scope, and the itemized Statement of Work follows the $500 on-site walkthrough, which is applied in full toward the project.</p>
 
       <div class="post-cta">
         <h2>Want a Firm Number for Your Space?</h2>
@@ -2301,7 +2313,7 @@ export const blogPosts = [
 
       <h2>What Does Building Your Own Studio Cost?</h2>
 
-      <p>A complete professional done-for-you installation, fully equipped with quality microphones, an audio interface, acoustic treatment, camera, lighting, and proper cable management, starts at $10,000. Where a specific project lands above that comes down to three things: whether you are recording video as well as audio, how many people sit at the table, and how much acoustic work your room needs.</p>
+      <p>A done-for-you installation runs $10,000 all in for a minimal one-host build: one host, one microphone, one camera, no in-person guests, and no set design. A typical solo build, fully equipped with quality microphones, an audio interface, acoustic treatment, camera, lighting, proper cable management, and design, lands around $15,000 all in, and shows with two or more hosts typically exceed $20,000. Where a specific project lands comes down to three things: whether you are recording video as well as audio, how many people sit at the table, and how much acoustic work your room needs.</p>
 
       <p>But here is the key point: those are one-time costs. Once the studio is built, your per-episode cost approaches zero. The equipment depreciates slowly, and quality gear lasts five to ten years or more with proper care.</p>
 
@@ -2309,13 +2321,13 @@ export const blogPosts = [
       <p>Let us model the break-even analysis for a professional who records weekly.</p>
       <ul>
         <li>Studio rental: $80 per hour x 52 sessions per year = $4,160 per year</li>
-        <li>Professional in-home setup: $10,000 one-time cost</li>
-        <li>Break-even: approximately 29 months</li>
+        <li>Minimal one-host setup, before set design: $10,000 one-time cost, break-even in approximately 29 months</li>
+        <li>Typical solo build with design: about $15,000 one-time cost, break-even in approximately 43 months</li>
       </ul>
-      <p>After month 29, every session in the home studio is free. By year three you have spent $12,480 on rentals against $10,000 once for ownership, and the gap widens every year after that. By year five the renter is past $20,000 and still owns nothing.</p>
+      <p>After break-even, every session in the home studio is free. By year three the renter has spent $12,480, already past the $10,000 minimal build. By year five the renter is past $20,000, well beyond a typical $15,000 solo build, and still owns nothing.</p>
 
       <h3>What About DIY vs. Professional Installation?</h3>
-      <p>You can absolutely build your own studio for less than $10,000 if you are willing to research, source, and install everything yourself. A capable DIY setup might run $1,500 to $3,000 in gear costs. But the total cost also includes your time, the inevitable mistakes, and the performance gap that comes from not having a professional acoustic design and equipment tuning. Many clients who came to us after a DIY attempt told us they spent 20 to 40 hours building something that still did not sound as good as a professionally installed setup.</p>
+      <p>You can absolutely build your own studio for less than the $10,000 our minimal one-host build costs before set design if you are willing to research, source, and install everything yourself. A capable DIY setup might run $1,500 to $3,000 in gear costs. But the total cost also includes your time, the inevitable mistakes, and the performance gap that comes from not having a professional acoustic design and equipment tuning. Many clients who came to us after a DIY attempt told us they spent 20 to 40 hours building something that still did not sound as good as a professionally installed setup.</p>
 
       <h2>When Does Renting Make Sense?</h2>
 

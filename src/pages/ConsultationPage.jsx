@@ -132,7 +132,7 @@ export default function ConsultationPage() {
       name: 'ATL Podcast Pros',
       url: 'https://atlpodcastpros.com',
       telephone: '(855) 529-1404',
-      address: { '@type': 'PostalAddress', addressLocality: 'Atlanta', addressRegion: 'GA', addressCountry: 'US' },
+      address: { '@type': 'PostalAddress', streetAddress: '8735 Dunwoody Place, Ste 6', addressLocality: 'Atlanta', addressRegion: 'GA', postalCode: '30350', addressCountry: 'US' },
     },
     areaServed: { '@type': 'City', name: 'Atlanta' },
     offers: {

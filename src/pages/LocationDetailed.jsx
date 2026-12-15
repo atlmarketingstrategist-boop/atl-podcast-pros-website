@@ -5,6 +5,15 @@ import { useBookingModal } from '../components/BookingModal'
 // (intro, leads, studio text, FAQ, nearby links) lives in locationPages.js.
 const CONSULT_PATH = '/podcast-studio-consultation-atlanta'
 
+const BUSINESS_ADDRESS = {
+  '@type': 'PostalAddress',
+  streetAddress: '8735 Dunwoody Place, Ste 6',
+  addressLocality: 'Atlanta',
+  addressRegion: 'GA',
+  postalCode: '30350',
+  addressCountry: 'US',
+}
+
 const processSteps = [
   { title: 'On-site walkthrough', desc: 'We assess your space, acoustics, technical setup, and visuals in person.' },
   { title: 'Custom equipment list', desc: 'Delivered within 5 business days. You buy directly from it, with no markup from us.' },
@@ -57,9 +66,9 @@ export default function LocationDetailed({ loc }) {
       name: 'ATL Podcast Pros',
       url: 'https://atlpodcastpros.com',
       telephone: '(855) 529-1404',
-      address: { '@type': 'PostalAddress', addressLocality: 'Atlanta', addressRegion: 'GA', addressCountry: 'US' },
+      address: BUSINESS_ADDRESS,
     },
-    areaServed: {
+    areaServed: loc.areaServed || {
       '@type': 'City',
       name: city,
       containedInPlace: { '@type': 'State', name: 'Georgia' },
@@ -102,11 +111,24 @@ export default function LocationDetailed({ loc }) {
             <p className="loc-hero__sub">{loc.heroSub}</p>
             <div className="loc-hero__cta">
               <Link to={CONSULT_PATH} className="btn btn-primary btn-lg">Book an On-Site Walkthrough</Link>
-              <button onClick={openModal} className="btn btn-outline btn-lg">Schedule a Free Call</button>
+              <button onClick={openModal} className="btn btn-outline btn-lg">Request a Walkthrough</button>
             </div>
           </div>
         </div>
       </section>
+
+      {/* Recent project */}
+      {loc.recentProject && (
+        <section className="section section-dark loc-project">
+          <div className="container loc-narrow loc-fade">
+            <div className="section-heading-wrap">
+              <span className="section-eyebrow" style={{ color: 'rgba(166,30,49,0.9)' }}>Recent Project</span>
+              <h2 className="loc-h2-light">Recent Project in {city}</h2>
+            </div>
+            {loc.recentProject.map((p) => <p className="loc-lead-light loc-lead-light--left" key={p.slice(0, 40)}>{p}</p>)}
+          </div>
+        </section>
+      )}
 
       {/* Intro */}
       <section className="section section-neutral">

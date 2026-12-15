@@ -156,8 +156,10 @@ export default function ChurchStudio() {
       email: 'info@atlpodcastpros.com',
       address: {
         '@type': 'PostalAddress',
+        streetAddress: '8735 Dunwoody Place, Ste 6',
         addressLocality: 'Atlanta',
         addressRegion: 'GA',
+        postalCode: '30350',
         addressCountry: 'US',
       },
     },

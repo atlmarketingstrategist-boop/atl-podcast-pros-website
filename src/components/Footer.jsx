@@ -17,13 +17,9 @@ const navLinks = [
 
 const serviceAreas = [
   { to: '/locations/podcast-studio-setup-buckhead', label: 'Buckhead' },
-  { to: '/locations/podcast-studio-setup-midtown-atlanta', label: 'Midtown Atlanta' },
-  { to: '/locations/podcast-studio-setup-decatur', label: 'Decatur' },
   { to: '/locations/podcast-studio-setup-alpharetta', label: 'Alpharetta' },
   { to: '/locations/podcast-studio-setup-sandy-springs', label: 'Sandy Springs' },
-  { to: '/locations/podcast-studio-setup-marietta', label: 'Marietta' },
   { to: '/locations/podcast-studio-setup-roswell', label: 'Roswell' },
-  { to: '/locations/podcast-studio-setup-dunwoody', label: 'Dunwoody' },
   { to: '/locations/podcast-studio-setup-milton', label: 'Milton' },
   { to: '/locations/podcast-studio-setup-cumming', label: 'Cumming' },
   { to: '/locations/podcast-studio-setup-johns-creek', label: 'Johns Creek' },
@@ -94,7 +90,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <span className="footer__contact-label">Location</span>
-                  <span>Atlanta, GA</span>
+                  <span>8735 Dunwoody Place, Ste 6, Atlanta, GA 30350</span>
                 </li>
               </ul>
             </div>

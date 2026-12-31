@@ -93,6 +93,20 @@ export default function Footer() {
                   <span>8735 Dunwoody Place, Ste 6, Atlanta, GA 30350</span>
                 </li>
               </ul>
+              <a
+                href="https://locatefaith.com/business/atl-podcast-pros"
+                target="_blank"
+                rel="noopener"
+                className="footer__badge"
+              >
+                <img
+                  src="https://locatefaith.com/brand/verified-badge-v2.svg"
+                  alt="Verified Christian Business on LocateFaith"
+                  width="240"
+                  height="107"
+                  loading="lazy"
+                />
+              </a>
             </div>
           </div>
 

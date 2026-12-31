@@ -123,6 +123,28 @@
   color: var(--color-primary);
 }
 
+/* LocateFaith badge: the navy artwork nearly matches the footer, so the border gives it an edge */
+.footer__badge {
+  display: inline-block;
+  max-width: 160px;
+  margin-top: 24px;
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 8px;
+  overflow: hidden;
+  opacity: 0.9;
+  transition: opacity 0.2s ease;
+}
+
+.footer__badge img {
+  width: 100%;
+  height: auto;
+}
+
+.footer__badge:hover,
+.footer__badge:focus-visible {
+  opacity: 1;
+}
+
 /* Bottom bar */
 .footer__bottom {
   display: flex;

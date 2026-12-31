@@ -469,8 +469,8 @@
 
 /* ===== RESOURCES NOTE ===== */
 .home-resources {
-  padding-top: 0;
-  padding-bottom: 72px;
+  padding-top: 56px;
+  padding-bottom: 56px;
 }
 
 .home-resources__text {
@@ -500,7 +500,8 @@
 
 @media (max-width: 640px) {
   .home-resources {
-    padding-bottom: 56px;
+    padding-top: 40px;
+    padding-bottom: 40px;
   }
 
   .home-resources__text {

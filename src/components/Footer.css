@@ -123,13 +123,15 @@
   color: var(--color-primary);
 }
 
-/* LocateFaith badge: the navy artwork nearly matches the footer, so the border gives it an edge */
+/* LocateFaith badge: the navy artwork nearly matches the footer, so the border gives it an edge.
+   The left panel of the SVG is transparent with navy lettering, so white sits behind that panel only. */
 .footer__badge {
   display: inline-block;
   max-width: 160px;
   margin-top: 24px;
   border: 1px solid rgba(255,255,255,0.25);
   border-radius: 8px;
+  background: linear-gradient(#fff, #fff) 2px 2px / 42% calc(100% - 4px) no-repeat #0c172f;
   overflow: hidden;
   opacity: 0.9;
   transition: opacity 0.2s ease;
